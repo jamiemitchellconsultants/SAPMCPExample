@@ -8,7 +8,26 @@ This document records what was asked, what was decided, why, and what followed.
 
 | # | Date | Title | Kind | Decision summary |
 |---|---|---|---|---|
-
+| [1](#entry-add-kiro-sdd-for-prompt-03) | 2026-07-30 | Add Kiro SDD for Prompt 03 | product | Add a requirements-first Kiro SDD under `.kiro/specs/fixed-sap-service-configuration/`. |
 
 ---
 
+<a id="entry-add-kiro-sdd-for-prompt-03"></a>
+
+## Entry 1 — 2026-07-30 — Add Kiro SDD for Prompt 03
+
+*Kind: product. Status: accepted.*
+
+## Context
+
+The Prompt 03 plan defines secret-free configuration and reviewed metadata for exactly two fixed SAP OData V2 services. A Kiro-compatible specification is needed to turn that plan into reviewable requirements, technical design, and traceable implementation tasks without applying the prompt.
+
+## Decision
+
+Add a requirements-first Kiro SDD under `.kiro/specs/fixed-sap-service-configuration/`. The specification preserves the fixed supplier-invoice and operational-accounting service topology, closed configuration, provider-based secret handling, reviewed offline metadata, bounded transport, explicit atomic metadata refresh, and loopback-only fake SAP testing.
+
+## Consequences
+
+Kiro can review and later execute discrete tasks against testable EARS requirements while retaining hard evidence gates for target-release SAP metadata. The specification does not implement Prompt 03, fetch metadata, add credentials, or change runtime behavior. This is a stacked pull request targeting the Prompt 03 plan branch so its diff contains only the three Kiro SDD artifacts.
+
+Validation: `git diff --cached --check` passed before commit. The committed scope contains only `requirements.md`, `design.md`, and `tasks.md` for this spec.
