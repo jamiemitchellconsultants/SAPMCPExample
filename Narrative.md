@@ -8,7 +8,24 @@ This document records what was asked, what was decided, why, and what followed.
 
 | # | Date | Title | Kind | Decision summary |
 |---|---|---|---|---|
-
+| [1](#entry-add-prompt-03-fixed-sap-service-configuration-plan) | 2026-07-30 | Add Prompt 03 fixed SAP service configuration plan | product | Add a planning-only document that defines the implementation boundaries for the supplier-invoice and operational-accounting services. |
 
 ---
 
+<a id="entry-add-prompt-03-fixed-sap-service-configuration-plan"></a>
+
+## Entry 1 — 2026-07-30 — Add Prompt 03 fixed SAP service configuration plan
+
+*Kind: product. Status: accepted.*
+
+## Context
+
+Prompt 03 requires a planning artifact for secret-free configuration and reviewed metadata for exactly two fixed SAP OData V2 services. The repository needs an implementation plan grounded in the reusable contract and the current solution structure before any implementation is applied.
+
+## Decision
+
+Add a planning-only document that defines the implementation boundaries for the supplier-invoice and operational-accounting services. The plan preserves the two fixed service roots, rejects a general SAP service registry, requires reviewed metadata snapshots, and keeps metadata refresh separate from runtime startup.
+
+## Consequences
+
+Future Prompt 03 implementation must use the two fixed services, closed configuration, bounded transport, secret-provider boundaries, reviewed offline metadata, and a loopback-only fake server. This pull request does not apply Prompt 03, fetch metadata, add credentials, or change runtime behavior. Validation is limited to repository inspection and git diff checks because only documentation is added.
