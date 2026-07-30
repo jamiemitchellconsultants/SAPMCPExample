@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+coverage/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key

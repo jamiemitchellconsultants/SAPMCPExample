@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../SapInvoiceMcp.Core/SapInvoiceMcp.Core.csproj" />
+  </ItemGroup>
+</Project>

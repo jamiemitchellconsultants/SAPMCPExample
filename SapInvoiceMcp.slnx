@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SapInvoiceMcp.Core/SapInvoiceMcp.Core.csproj" />
+    <Project Path="src/SapInvoiceMcp.Sap/SapInvoiceMcp.Sap.csproj" />
+    <Project Path="src/SapInvoiceMcpServer/SapInvoiceMcpServer.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/SapInvoiceMcp.Tests/SapInvoiceMcp.Tests.csproj" />
+  </Folder>
+</Solution>
